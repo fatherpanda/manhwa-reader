@@ -1,0 +1,12 @@
+node_modules
+dist
+target
+.git
+.idea
+.vscode
+*.tar
+Dockerfile
+compose.yaml
+manhwa/node_modules
+manhwa/dist
+manhwa/.quasar

@@ -1,0 +1,11 @@
+services:
+  app:
+    build:
+      args:
+        JAR_FILE: target/manhwa-0.0.1-SNAPSHOT.jar
+    container_name: manhwa-docker
+    ports:
+      - "1212:8080"
+    volumes:
+      - ./temp:/app/temp
+      - ./conf:/app/conf
